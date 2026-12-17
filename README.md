@@ -19,7 +19,7 @@ Digital transformation professional focused on helping organizations adopt AI, d
 
 | Project | Description | Key Focus |
 | :--- | :--- | :--- |
-| 🚀 **[elevenlabs-adoption-lab](https://github.com/maurobertone/digital-customer-journey)** | Scalable AI product adoption framework | Onboarding, Product Usage Analytics, Expansion |
+| 🚀 **[elevenlabs-adoption-lab](https://github.com/maurobertone/elevenlabs-adoption-lab])** | Scalable AI product adoption framework | Onboarding, Product Usage Analytics, Expansion |
 | 🎙️ **[elevenagents-customer-support-demo](https://github.com/maurobertone/elevenagents-customer-support-demo)** | Conversational AI Agent & Prompt Testing | Agent Deployment, Evaluation, Failure Mode Analysis |
 | 📊 **[ai-adoption-metrics](https://github.com/maurobertone/ai-adoption-metrics)** | Synthetic Customer Dataset & Dashboard | Leading Indicators, Churn Risk, Activation Rate |
 | ⚡ **[ai-content-workflow](https://github.com/maurobertone/ai-content-workflow)** | Multi-tool Generative AI Pipeline | Text-to-Speech API, Audio Automation |
